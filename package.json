@@ -12,9 +12,9 @@
   "scripts": {
     "test": "node --test tests/*.test.js services/*/tests/*.test.js 2>/dev/null || node --test tests",
     "lint": "eslint services shared tests || true",
-    "start:auth": "node services/auth/src/index.js",
-    "start:chat": "node services/chat/src/index.js",
-    "start:notif": "node services/notification/src/index.js",
+    "start:auth": "node init && node services/auth/src/index.js",
+    "start:chat": "node init && node services/chat/src/index.js",
+    "start:notif": "node init && node services/notification/src/index.js",
     "up": "docker compose up --build",
     "down": "docker compose down -v"
   },
